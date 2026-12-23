@@ -1,0 +1,9 @@
+region,manager,salesperson,item,units,amount
+East,Rani,Arun,Pen,10,100
+East,Rani,Arun,Book,4,200
+East,Rani,Tara,Pen,12,120
+West,Kiran,Deep,Book,8,400
+West,Kiran,Meera,File,6,180
+West,Kiran,Meera,Pen,5,50
+East,Uma,Sam,File,3,90
+East,Uma,Sam,Book,6,300

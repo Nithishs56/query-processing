@@ -1,0 +1,5 @@
+job_id,job_title,min_salary,max_salary
+IT,Developer,40000,85000
+QA,Test Engineer,35000,70000
+HR,HR Officer,32000,60000
+SA,Sales Manager,50000,90000
